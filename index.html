@@ -1,387 +1,146 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Green Shop — Xona oʻsimliklari va ekologik koʻkalamzorlashtirish</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23059669'><path d='M12 2a9 9 0 00-9 9c0 4.17 2.84 7.67 6.69 8.69L12 22l2.31-2.31C18.16 18.67 21 15.17 21 11a9 9 0 00-9-9zm0 15a6 6 0 110-12 6 6 0 010 12z'/></svg>">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Koʻkat (Toxa) — Xona oʻsimliklari, tuvaklar va koʻkalamzorlashtirish</title>
+<meta name="description" content="Deraza qaysi tomonga qaraydi, haftada necha marta suv bera olasiz? Shuni yozing, florist sizga oson parvarishlanadigan oʻsimlik tanlab beradi va tuvakka ekib olib keladi.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--main:#166534;--dark:#05200f;--accent:#b45309;--soft:#eff8f1;--font:'Manrope'}</style>
 </head>
 <body>
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span><span>Koʻkat <small>(Toxa)</small></span></a>
+    <nav class="nav" id="nav" aria-label="Asosiy menyu">
+      <a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#tartib">Qanday ishlaymiz</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a>
+    </nav>
+    <a class="btn small" href="#aloqa">Soʻrov yuborish</a>
+    <button class="burger" id="burger" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="nav"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+  </div>
+</header>
 
-  <!-- HEADER -->
-  <header class="header">
-    <div class="container nav-container">
-      <a href="#hero" class="logo">
-        <span class="logo-plant"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span>
-        <span class="logo-name">GREEN <span>SHOP</span></span>
-      </a>
-
-      <input type="checkbox" id="menu-toggle" class="menu-toggle">
-      <label for="menu-toggle" class="burger-btn" aria-label="Menyuni ochish">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
-
-      <nav class="nav-menu">
-        <a href="#haqimizda" class="nav-link">Biz haqimizda</a>
-        <a href="#katalog" class="nav-link">Oʻsimliklar</a>
-        <a href="#parvarish" class="nav-link">Parvarish xizmati</a>
-        <a href="#afzalliklar" class="nav-link">Afzalliklar</a>
-        <a href="#fikrlar" class="nav-link">Fikrlar</a>
-        <a href="#buyurtma" class="btn btn-green nav-btn">Gullarni tanlash</a>
-      </nav>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="tag">Xona oʻsimliklari, tuvaklar va koʻkalamzorlashtirish</p>
+      <h1>Uyingizga mos gul — yorugʻligi va vaqtingizga qarab</h1>
+      <p class="lead">Deraza qaysi tomonga qaraydi, haftada necha marta suv bera olasiz? Shuni yozing, florist sizga oson parvarishlanadigan oʻsimlik tanlab beradi va tuvakka ekib olib keladi.</p>
+      <div class="actions"><a class="btn" href="#aloqa">Soʻrov yuborish</a><a class="btn ghost" href="#xizmatlar">Narxlarni koʻrish</a></div>
+      <ul class="facts"><li><i class="fa-solid fa-clock" aria-hidden="true"></i>Oʻsimlikka 14 kun kafolat</li><li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Tuvakka ekib beramiz</li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Parvarish boʻyicha maslahat bepul</li></ul>
     </div>
-  </header>
+    <figure class="hero-photo"><img src="img/c03.jpg" alt="Koʻkat" width="960" height="640"></figure>
+  </div>
+</section>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="green-badge"><i class="fa-solid fa-leaf" aria-hidden="true"></i> Uyingizga jonli tabiat nafasini olib kiring</div>
-        <h1 class="hero-title">Shinam xonadon va ofis uchun sara xona gullari</h1>
-        <p class="hero-desc">
-          Green Shop — havoni tozalovchi, kayfiyatni koʻtaruvchi sogʻlom xona oʻsimliklari, keramik tuvaklar va oʻsimliklarni professional parvarishlash boʻyicha ekologik doʻkon.
-        </p>
-        <div class="hero-actions">
-          <a href="#katalog" class="btn btn-green btn-lg">Oʻsimliklar katalogi</a>
-          <a href="#parvarish" class="btn btn-outline-green btn-lg">Parvarish boʻyicha qoʻllanma</a>
-        </div>
-        <div class="hero-features">
-          <span>✓ 14 kunlik oʻsimlik kafolati</span>
-          <span>✓ Mos tuvakka bepul koʻchirib berish</span>
-          <span>✓ Shahar boʻylab ehtiyotkor yetkazish</span>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="plant-card">
-          <div class="pc-badge">Eng xaridorgir</div>
-          <div class="plant-svg">
-            <svg viewBox="0 0 160 140" width="130" height="110" fill="none">
-              <!-- Pot -->
-              <polygon points="50,90 110,90 100,130 60,130" fill="#d97706"/>
-              <!-- Plant leaves -->
-              <path d="M80 90Q70 40 40 30Q65 60 80 90Z" fill="#059669"/>
-              <path d="M80 90Q90 40 120 30Q95 60 80 90Z" fill="#10b981"/>
-              <path d="M80 90Q80 20 80 15Q85 50 80 90Z" fill="#047857"/>
-            </svg>
-          </div>
-          <div class="pc-info">
-            <span class="pc-cat">Xona Oʻsimligi</span>
-            <h3>Monstera Deliciosa</h3>
-            <p>Katta naqshinkor bargli, havoni ajoyib tozalovchi va har qanday interyerga mos tropik oʻsimlik.</p>
-            <div class="pc-price-row">
-              <span class="pc-price">180 000 soʻm</span>
-              <a href="#buyurtma" class="btn btn-sm btn-green">Savatga</a>
-            </div>
-          </div>
-        </div>
-      </div>
+<section class="sec" id="xizmatlar">
+  <div class="wrap">
+    <div class="head"><h2>Xizmatlar va narxlar</h2><p>Narxlar 2026-yil uchun. Aniq summa buyurtma paytida kelishiladi.</p></div>
+    <div class="tabs" role="tablist"><button type="button" role="tab" data-g="" aria-selected="true">Hammasi</button><button type="button" role="tab" data-g="Xona oʻsimliklari" aria-selected="false">Xona oʻsimliklari</button><button type="button" role="tab" data-g="Tuvak va parvarish" aria-selected="false">Tuvak va parvarish</button><button type="button" role="tab" data-g="Ofislar uchun" aria-selected="false">Ofislar uchun</button></div>
+    <div class="items" id="items">
+      <article class="item" data-g="Xona oʻsimliklari">
+        <div><h3>Monstera, 80 sm</h3><p>Yorugʻ joy, haftada bir suv</p></div>
+        <div class="price"><b>380 000 soʻm</b><span>/ dona</span><button type="button" class="pick" data-id="x0">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Xona oʻsimliklari">
+        <div><h3>Sansevieriya</h3><p>Soyada ham oʻsadi, ikki haftada bir suv</p></div>
+        <div class="price"><b>150 000 soʻm</b><span>/ dona</span><button type="button" class="pick" data-id="x1">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Xona oʻsimliklari">
+        <div><h3>Fikus Lirata, 1 m</h3><p>Katta barglar, yorugʻ deraza yonida</p></div>
+        <div class="price"><b>520 000 soʻm</b><span>/ dona</span><button type="button" class="pick" data-id="x2">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Xona oʻsimliklari">
+        <div><h3>Kaktuslar toʻplami</h3><p>Uchta kichik tuvakda</p></div>
+        <div class="price"><b>120 000 soʻm</b><span>/ toʻplam</span><button type="button" class="pick" data-id="x3">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Tuvak va parvarish">
+        <div><h3>Keramik tuvak</h3><p>Oʻzbek kulollari, 3 oʻlchamda</p></div>
+        <div class="price"><b>90 000 soʻm</b><span>/ dona</span><button type="button" class="pick" data-id="x4">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Tuvak va parvarish">
+        <div><h3>Koʻchirib ekish</h3><p>Uyingizga kelib, tuproq bilan</p></div>
+        <div class="price"><b>60 000 soʻm</b><span>/ oʻsimlik</span><button type="button" class="pick" data-id="x5">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Ofislar uchun">
+        <div><h3>Ofis koʻkalamzorlashtirish</h3><p>Loyiha, oʻsimliklar va oylik parvarish</p></div>
+        <div class="price"><b>kelishiladi</b><span></span><button type="button" class="pick" data-id="x6">Tanlash</button></div>
+      </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- BIZ HAQIMIZDA -->
-  <section class="section bg-light" id="haqimizda">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Yashil makon</span>
-        <h2 class="section-title">Oʻsimliklar — shinamlik va sogʻlom muhit kaliti</h2>
-        <p class="section-desc">Tirik oʻsimliklar xonadagi havoni namlantiradi va kislorod miqdorini oshiradi.</p>
-      </div>
-
-      <div class="about-grid">
-        <div class="ab-item">
-          <div class="ai-icon"><i class="fa-solid fa-seedling" aria-hidden="true"></i></div>
-          <h3>Sogʻlom tomirlar</h3>
-          <p>Har bir oʻsimlik Niderlandiya va mahalliy issiqxonalarda maxsus parvarish qilinib, immuniteti mustahkamlangan.</p>
-        </div>
-        <div class="ab-item">
-          <div class="ai-icon"><i class="fa-solid fa-jar" aria-hidden="true"></i></div>
-          <h3>Keramik tuvaklar</h3>
-          <p>Oʻsimlik ildizlari erkin nafas olishi uchun tabiiy loydan yasalgan chiroyli mualliflik idishlari.</p>
-        </div>
-        <div class="ab-item">
-          <div class="ai-icon"><i class="fa-solid fa-wheat-awn" aria-hidden="true"></i></div>
-          <h3>Mutaxassis maslahati</h3>
-          <p>Agronomlarimiz uyingizning yorugʻlik darajasiga qarab eng mos keladigan gullarni tanlashda yordam beradi.</p>
-        </div>
-      </div>
+<section class="sec soft" id="biz-haqimizda">
+  <div class="wrap about">
+    <figure><img src="img/c06.jpg" alt="Koʻkat" loading="lazy" width="960" height="640"></figure>
+    <div>
+      <h2>Oʻsimlikni sotmaymiz — uyingizga joylaymiz</h2>
+      <p>Doʻkon Yunusobodda kichik issiqxona bilan boshlangan. Oʻsimliklarni bir oy issiqxonada moslashtiramiz, keyin sotuvga chiqaramiz — shuning uchun ular uyda ham yaxshi oʻsadi. Har bir oʻsimlik bilan parvarish kartochkasi beriladi.</p>
+      <ul class="ticks"><li><i class="fa-solid fa-check" aria-hidden="true"></i>Toʻgʻri tuvak va tuproq tanlaymiz</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Kasal oʻsimlikni surat boʻyicha tekshiramiz</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Taʼtilga ketsangiz, parvarishga olamiz</li></ul>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- OʻSIMLIKLAR KATALOGI -->
-  <section class="section" id="katalog">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Gullar olami</span>
-        <h2 class="section-title">Ommabop xona oʻsimliklari</h2>
-        <p class="section-desc">Har bir oʻsimlikka mos tuproq va parvarish boʻyicha eslatma qoʻshib beriladi.</p>
-      </div>
+<section class="sec" id="tartib">
+  <div class="wrap">
+    <div class="head"><h2>Qanday ishlaymiz</h2></div>
+    <ol class="steps"><li><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i><h3>Xonangiz haqida yozing</h3><p>Yorugʻlik va vaqtingiz</p></li><li><i class="fa-solid fa-comments" aria-hidden="true"></i><h3>Florist tanlaydi</h3><p>2–3 variant suratda</p></li><li><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i><h3>Ekib olib boramiz</h3><p>Tuvak va tuproq bilan</p></li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><h3>Parvarish</h3><p>Savollarga Telegramʼda javob</p></li></ol>
+  </div>
+</section>
 
-      <div class="plants-grid">
-        <!-- 1 -->
-        <div class="p-card">
-          <div class="p-icon-box"><i class="fa-solid fa-seedling" aria-hidden="true"></i></div>
-          <div class="p-body">
-            <span class="p-type">Qulay parvarish</span>
-            <h3>Fikus Benjamina</h3>
-            <p>Shoxlari zich, chiroyli mayda yashil bargli klassik xona daraxti (balandligi 70 sm).</p>
-            <div class="p-footer">
-              <span class="p-price">140 000 soʻm</span>
-              <a href="#buyurtma" class="btn btn-sm btn-outline-green">Tanlash</a>
-            </div>
-          </div>
-        </div>
+<section class="sec soft" id="savollar">
+  <div class="wrap narrow">
+    <div class="head"><h2>Koʻp beriladigan savollar</h2></div>
+    <details open><summary>Oʻsimlik qurib qolsa nima boʻladi?</summary><p>14 kun ichida bepul almashtiramiz. Keyin ham surat yuborsangiz, sababini aytib beramiz.</p></details>
+    <details><summary>Yetkazish narxi qancha?</summary><p>Toshkent ichida 25 000 soʻm, 300 000 soʻmdan ortiq buyurtmada bepul.</p></details>
+    <details><summary>Mushuk va itlarga zararsiz oʻsimliklar bormi?</summary><p>Ha, florist faqat uy hayvonlariga xavfsiz oʻsimliklarni tanlab beradi.</p></details>
+  </div>
+</section>
 
-        <!-- 2 -->
-        <div class="p-card">
-          <div class="p-icon-box"><i class="fa-solid fa-seedling" aria-hidden="true"></i></div>
-          <div class="p-body">
-            <span class="p-type">Kam sugʻoriladigan</span>
-            <h3>Sukkulentlar Toʻplami</h3>
-            <p>Kam eʼtibor talab qiluvchi, ish stoli va kompyuter yoniga mos 3 ta ixcham kaktuslar toʻplami.</p>
-            <div class="p-footer">
-              <span class="p-price">95 000 soʻm</span>
-              <a href="#buyurtma" class="btn btn-sm btn-outline-green">Tanlash</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- 3 -->
-        <div class="p-card">
-          <div class="p-icon-box"><i class="fa-solid fa-leaf" aria-hidden="true"></i></div>
-          <div class="p-body">
-            <span class="p-type">Havoni tozalovchi</span>
-            <h3>Sansevyeriya (Qaynona tili)</h3>
-            <p>Kechasi ham kislorod ishlab chiqaruvchi, eng chidamli va zamonaviy oʻsimliklardan biri.</p>
-            <div class="p-footer">
-              <span class="p-price">120 000 soʻm</span>
-              <a href="#buyurtma" class="btn btn-sm btn-outline-green">Tanlash</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- 4 -->
-        <div class="p-card">
-          <div class="p-icon-box"><i class="fa-solid fa-tree" aria-hidden="true"></i></div>
-          <div class="p-body">
-            <span class="p-type">Premium</span>
-            <h3>Zamiokulkas (Dollar daraxti)</h3>
-            <p>Yaltiroq qalin toʻq yashil barglar, uzoq vaqt suvsizlikka chidamli va nihoyatda chiroyli.</p>
-            <div class="p-footer">
-              <span class="p-price">210 000 soʻm</span>
-              <a href="#buyurtma" class="btn btn-sm btn-outline-green">Tanlash</a>
-            </div>
-          </div>
-        </div>
-      </div>
+<section class="sec dark" id="aloqa">
+  <div class="wrap contact">
+    <div>
+      <h2>Oʻsimlik tanlashda yordam</h2>
+      <p>Formani toʻldiring, ish vaqtida 15 daqiqa ichida qoʻngʻiroq qilamiz.</p>
+      <ul class="info">
+        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+998998705403">+998 99 870 54 03</a></li>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Toshkent, Yunusobod tumani, 17-mavze, Bogʻishamol koʻchasi, 220-uy<small>Moʻljal: Yunusobod gullar bozori</small></span></li>
+        <li><i class="fa-solid fa-clock" aria-hidden="true"></i>Har kuni 9:00 – 20:00</li>
+        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i>gul@kokat-namuna.uz</li>
+        <li><i class="fa-brands fa-telegram" aria-hidden="true"></i>Telegram: @kokat_gullar</li>
+      </ul>
     </div>
-  </section>
+    <form class="form" id="form" novalidate>
+      <label>Ismingiz<input id="f-name" name="name" autocomplete="name" placeholder="Masalan: Dilnoza" required></label>
+      <label>Telefon raqamingiz<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 90 123 45 67" required></label>
+      <label>Xizmat<select id="f-item" name="item"><option value="x0">Monstera, 80 sm — 380 000 soʻm</option><option value="x1">Sansevieriya — 150 000 soʻm</option><option value="x2">Fikus Lirata, 1 m — 520 000 soʻm</option><option value="x3">Kaktuslar toʻplami — 120 000 soʻm</option><option value="x4">Keramik tuvak — 90 000 soʻm</option><option value="x5">Koʻchirib ekish — 60 000 soʻm</option><option value="x6">Ofis koʻkalamzorlashtirish — kelishiladi</option></select></label>
+      <div class="row2">
+        <label>Soni<input id="f-extra" name="extra" type="number" min="1" value="1"></label>
 
-  <!-- PARVARISH XIZMATI -->
-  <section class="section bg-light" id="parvarish">
-    <div class="container care-wrapper">
-      <div class="care-info">
-        <span class="sub-title">Yashil xizmat</span>
-        <h2 class="section-title">Oʻsimliklar uchun professional parvarish servisi</h2>
-        <p class="care-desc">
-          Gullaringiz sargʻayyaptimi yoki boshqa tuvakka koʻchirish kerakmi? Mutaxassisimiz uyingiz yoki ofisingizga tashrif buyurib, oʻsimliklarni toʻliq sogʻlomlashtirib beradi.
-        </p>
-        <ul class="care-list">
-          <li>Yangi mineral tuproqqa koʻchirib oʻtkazish</li>
-          <li>Zararkunandalarga qarshi biologik ishlov berish</li>
-          <li>Vitaminlar va mikroelementlar bilan oziqlantirish</li>
-          <li>Shox-shabbalarni chiroyli shaklga keltirish</li>
-        </ul>
-        <a href="#buyurtma" class="btn btn-green">Usta chaqirish</a>
       </div>
+      <label>Izoh<textarea id="f-note" name="note" rows="3" placeholder="Qoʻshimcha istaklaringiz"></textarea></label>
+      <p class="sum" id="sum" aria-live="polite"></p>
+      <button class="btn wide" type="submit">Soʻrov yuborish</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
 
-      <div class="care-card-box">
-        <div class="cc-item">
-          <span class="cc-badge">Ofislar uchun</span>
-          <h3>Oylik fitodizayn xizmati</h3>
-          <p>Ofisingizdagi barcha oʻsimliklarni haftasiga bir marta kelib sugʻorish, tozalash va parvarishlash.</p>
-          <span class="cc-price">450 000 soʻm / oyiga</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- AFZALLIKLAR -->
-  <section class="section" id="afzalliklar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Nega Green Shop?</span>
-        <h2 class="section-title">Oʻsimliklar ixlosmandlari nega bizni tanlaydi?</h2>
-        <p class="section-desc">Biz har bir gulni yangi uyiga mehr bilan joʻnatamiz.</p>
-      </div>
-
-      <div class="perks-grid">
-        <div class="perk-box">
-          <div class="pb-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
-          <h3>14 kunlik moslashuv kafolati</h3>
-          <p>Agar oʻsimlik yangi muhitda nobud boʻlsa, uni bepul almashtirib beramiz.</p>
-        </div>
-        <div class="perk-box">
-          <div class="pb-icon"><i class="fa-solid fa-car" aria-hidden="true"></i></div>
-          <h3>Xavfsiz termo-yetkazish</h3>
-          <p>Qishda sovuqdan, yozda quyoshdan asrovchi maxsus himoya qutilarida yetkaziladi.</p>
-        </div>
-        <div class="perk-box">
-          <div class="pb-icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></div>
-          <h3>Shaxsiy parvarish pasporti</h3>
-          <p>Har bir gul bilan birga uni sugʻorish va yorugʻlik rejimi yozilgan kartochka beriladi.</p>
-        </div>
-        <div class="perk-box">
-          <div class="pb-icon"><i class="fa-solid fa-gift" aria-hidden="true"></i></div>
-          <h3>Sovgʻabop qadoqlash</h3>
-          <p>Yaqinlaringiz uchun chiroyli bezatilgan holda tabriknoma bilan yetkazib beramiz.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FIKRLAR -->
-  <section class="section bg-light" id="fikrlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Mijozlarimiz</span>
-        <h2 class="section-title">Gullarimiz uylariga quvonch ulashgan insonlar</h2>
-        <p class="section-desc">Haqiqiy xaridorlarning samimiy taassurotlari.</p>
-      </div>
-
-      <div class="reviews-grid">
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"Katta Monstera buyurtma qilgan edim. Qutisini ochganimda hayratda qoldim — barglari shunday toza, yaltirab turibdi. Qulay idishga ham oʻzlari koʻchirib berishdi."</p>
-          <div class="rev-author">
-            <strong>Nilufar Saidova</strong>
-            <span>Arxitektor, Toshkent</span>
-          </div>
-        </div>
-
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"Ofisimiz uchun 10 ta oʻsimlik oldik. Xodimlarimiz juda xursand, ish xonamiz ancha shinam va yorug‘ boʻlib qoldi. Yetkazib berish juda tez va tartibli."</p>
-          <div class="rev-author">
-            <strong>Otabek Shokirov</strong>
-            <span>IT-kompaniya rahbari</span>
-          </div>
-        </div>
-
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"Gullar parvarishi boʻyicha berilgan maslahatlar juda foydali boʻldi. Zamiokulkas 6 oydan beri chiroyli oʻsyapti. Rahmat kattakon!"</p>
-          <div class="rev-author">
-            <strong>Gavhar Xolmatova</strong>
-            <span>Uy bekasi, Chirchiq</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BUYURTMA / FORMA -->
-  <section class="section" id="buyurtma">
-    <div class="container">
-      <div class="order-box">
-        <div class="order-info">
-          <span class="sub-title text-white">Yashil burchak</span>
-          <h2 class="order-title">Sevimli oʻsimligingizni tanlang</h2>
-          <p class="order-desc">
-            Manzilingiz va qiziqtirgan oʻsimlikni koʻrsating. Floristimiz 15 daqiqada siz bilan bogʻlanadi.
-          </p>
-          <div class="order-contacts">
-            <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Toshkent sh., Chilonzor tumani, Lutfiy koʻchasi, 33-uy</p>
-            <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +998 71 200 90 10</p>
-            <p>⏰ Har kuni: 09:00 — 20:00</p>
-          </div>
-        </div>
-
-        <div class="order-form-container">
-          <form class="order-form" action="#buyurtma" method="get">
-            <div class="form-group">
-              <label for="gs-name">Ismingiz</label>
-              <input type="text" id="gs-name" placeholder="Masalan: Mohira" required>
-            </div>
-            <div class="form-group">
-              <label for="gs-phone">Telefon raqamingiz</label>
-              <input type="tel" id="gs-phone" placeholder="+998 90 123 45 67" required>
-            </div>
-            <div class="form-group">
-              <label for="gs-plant">Oʻsimlik turi</label>
-              <select id="gs-plant">
-                <option value="monstera">Monstera Deliciosa (180 000 soʻm)</option>
-                <option value="fikus">Fikus Benjamina (140 000 soʻm)</option>
-                <option value="succulent">Sukkulentlar Toʻplami (95 000 soʻm)</option>
-                <option value="sansevieria">Sansevyeriya (120 000 soʻm)</option>
-                <option value="zamioculcas">Zamiokulkas (210 000 soʻm)</option>
-                <option value="care">Oʻsimliklar parvarishi xizmati</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="gs-addr">Yetkazish manzili</label>
-              <input type="text" id="gs-addr" placeholder="Tuman, koʻcha, uy raqami" required>
-            </div>
-            <button type="submit" class="btn btn-green btn-block btn-lg">Buyurtmani tasdiqlash</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="logo">
-            <span class="logo-plant"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span>
-            <span class="logo-name text-white">GREEN <span>SHOP</span></span>
-          </div>
-          <p class="brand-text">
-            Xona oʻsimliklari, gullar va oʻsimliklar parvarishi boʻyicha ekologik doʻkon.
-          </p>
-        </div>
-
-        <div class="footer-col">
-          <h4>Katalog</h4>
-          <ul>
-            <li><a href="#katalog">Katta xona gullari</a></li>
-            <li><a href="#katalog">Sukkulent va kaktuslar</a></li>
-            <li><a href="#katalog">Keramik tuvaklar</a></li>
-            <li><a href="#parvarish">Oʻsimlik parvarishi</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Kompaniya</h4>
-          <ul>
-            <li><a href="#haqimizda">Biz haqimizda</a></li>
-            <li><a href="#afzalliklar">Kafolatlarimiz</a></li>
-            <li><a href="#fikrlar">Xaridorlar fikri</a></li>
-            <li><a href="#buyurtma">Yetkazib berish</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Aloqa</h4>
-          <p>Toshkent sh., Lutfiy koʻchasi, 33-uy</p>
-          <p>+998 71 200 90 10</p>
-          <p>info@greenshop-namuna.uz</p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Green Shop ekodoʻkoni. Barcha huquqlar himoyalangan.</p>
-        <p class="demo-notice">Bu namunaviy dizayn</p>
-      </div>
-    </div>
-  </footer>
-
+<footer class="foot">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span><span>Koʻkat <small>(Toxa)</small></span></a><p>Xona oʻsimliklari, tuvaklar va koʻkalamzorlashtirish.</p></div>
+    <div><h3>Boʻlimlar</h3><a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a></div>
+    <div><h3>Aloqa</h3><span>+998 99 870 54 03</span><span>Har kuni 9:00 – 20:00</span></div>
+  </div>
+  <div class="wrap fine">
+    <p>UI namunasi: kompaniya, manzil, telefon va narxlar namuna uchun yozilgan.</p>
+    <p>Suratlar: <a href="https://commons.wikimedia.org/wiki/File:Houseplant_Calathea_orbifolia.jpg">Supsoph</a>, CC BY-SA 4.0; <a href="https://commons.wikimedia.org/wiki/File:Houseplants_in_Michigan.jpg">F. D. Richards</a>, CC BY-SA 2.0 — Wikimedia Commons.</p>
+  </div>
+</footer>
+<script>window.ITEMS=[{"id":"x0","name":"Monstera, 80 sm","price":380000},{"id":"x1","name":"Sansevieriya","price":150000},{"id":"x2","name":"Fikus Lirata, 1 m","price":520000},{"id":"x3","name":"Kaktuslar toʻplami","price":120000},{"id":"x4","name":"Keramik tuvak","price":90000},{"id":"x5","name":"Koʻchirib ekish","price":60000},{"id":"x6","name":"Ofis koʻkalamzorlashtirish","price":0}];</script>
+<script src="app.js"></script>
 </body>
 </html>
-
